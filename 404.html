@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved to OpenWARP</title>
+<meta name="robots" content="noindex">
+<script>
+  // Any old /Splitwire/... (any casing) link goes to the same page under /OpenWARP/.
+  (function () {
+    var p = location.pathname, m = p.match(/^\/splitwire(\/.*)?$/i);
+    if (m) location.replace("/OpenWARP" + (m[1] || "/") + location.search + location.hash);
+  })();
+</script>
+</head>
+<body>
+<p>Page not found. Looking for <a href="https://arpanz.github.io/OpenWARP/">OpenWARP (formerly Splitwire)</a>?</p>
+</body>
+</html>
